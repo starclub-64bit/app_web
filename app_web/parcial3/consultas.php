@@ -7,6 +7,7 @@
 	<header>
 		<h1>Base de Datos - Consultas</h1>
 	</header>
+	<div class="contenedor">
 <h1>Consultas</h1>
 <?php
 include("config.php");	
@@ -27,6 +28,7 @@ if($conexion)
 	mysqli_close($conexion);
 }
 ?>
+	</div>
 <footer>
 	<p>
 		Renata Rodríguez Martínez | 189363

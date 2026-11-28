@@ -11,6 +11,8 @@
             <h1>Actividad 25 - Fecha en PHP</h1>
         </header>
 
+        <div class="contenedor">
+
         <?php
             $dia=date("d");
             if ($dia<=10)
@@ -18,7 +20,7 @@
             else
                 {    echo "sitio fuera de servicio";  }
         ?>
-
+        </div>
         <footer>
             <p>Renata Rodríguez Martínez | 189363</p>
         </footer>

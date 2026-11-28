@@ -14,7 +14,7 @@
                 Actividad 28 - Ciclos en PHP
             </h1>
         </header>
-
+        <div class="contenedor">
     <?php
         $cars = array (
         array("Volvo", 22, 18),
@@ -37,7 +37,7 @@
 
         
     ?>
-    
+        </div>
         <footer>
             <p>Renata Rodríguez Martínez | 189363</p>
         </footer>

@@ -8,14 +8,14 @@
         <header>
             <h1>Actividad 21 - Suma de Números</h1>
         </header>
-
+        <div class="contenedor">
         <?php
         $num1=15;
         $num2=20;
         $suma=$num1+$num2;
         echo "$num1 + $num2 = $suma";
         ?>
-
+        </div>
         <footer>
             <p>Renata Rodríguez Martínez | 189363</p>
         </footer>

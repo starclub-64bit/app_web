@@ -11,6 +11,7 @@
                 Actividad 31 - Formulario Anagramas
             </h1>
         </header>
+        <div class="contenedor">
         <?php
             $palabra1 = $_POST['palabra1'];
             $palabra2 = $_POST['palabra2'];
@@ -37,7 +38,7 @@
             }
 
         ?>
-
+        </div>
         <footer>
             <p>Renata Rodríguez Martínez | 189363</p>
         </footer>

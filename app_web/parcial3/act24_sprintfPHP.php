@@ -6,7 +6,7 @@
     </head>
     <body>
         <header><h1>Actividad 24 - Sprintf</h1></header>
-
+        <div class="contenedor">
         <?php
         $num=26.3482837823781;
         $num2=15.249;
@@ -15,7 +15,7 @@
         echo "El numero es: $decimales <br>";
         echo "El numero es: $decimales2 <br>";
         ?>
-
+        </div>
         <footer>
             <p>Renata Rodríguez Martínez | 189363</p>
         </footer>

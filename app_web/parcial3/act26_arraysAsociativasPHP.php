@@ -10,14 +10,14 @@
         <header>
             <h1>Actividad 26 - Arrays Asociativas en PHP</h1>
         </header>
-
+        <div class="contenedor">
         <?php 
             $capital['SLP']= " San Luis Potosí ";
             $capital['NL']= " Monterrey ";
             $capital['NAY']= " Tepic ";
             echo "La capital de Nuevo León es:".$capital['NL'];
         ?>
-
+        </div>
 
         <footer>
             <p>Renata Rodríguez Martínez | 189363</p>

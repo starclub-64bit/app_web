@@ -10,6 +10,8 @@
             <h1>Actividad 31 - Anagrama</h1>
         </header>
 
+        <div class="contenedor">
+
         <h3>Ingresa dos palabras:</h3>
         <form action="act31_formularioanagramas.php" method="post">
             Palabra 1: 
@@ -18,6 +20,7 @@
             <input type="text" name="palabra2"><br>
             <input type="submit">
         </form>
+        </div>
 
         <footer>
             <p>Renata Rodríguez Martínez | 189363</p>

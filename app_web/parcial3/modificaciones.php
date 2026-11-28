@@ -7,6 +7,7 @@
     <header>
 		<h1>Base de Datos - Modificaciones</h1>
 	</header>
+    <div class="contenedor">
 <h1>MODIFICACIONES</h1>
 <form action="<?php echo $_SERVER['PHP_SELF']; ?>" method="post">
 RFC:		
@@ -65,6 +66,7 @@ Nombre:		<input type="text" name="nombre">  <br>
 Mail	:	<input type="text" name="correo">  <br>
 <input type="submit" name="enviar">
 </form>
+    </div>
 <footer>
 	<p>
 		Renata Rodríguez Martínez | 189363

@@ -6,6 +6,7 @@
     </head>
     <body>
         <header><h1>Actividad 22 - Operadores Matemáticos</h1></header>
+        <div class="contenedor">
         <h3>Calcular el IVA</h3>
         <?php
         $precio=100;
@@ -15,7 +16,7 @@
         echo "IVA es: $iva <br>";
         echo "Total: $total";
         ?>
-
+        </div>
         <footer>
             <p>Renata Rodríguez Martínez | 189363</p>
         </footer>

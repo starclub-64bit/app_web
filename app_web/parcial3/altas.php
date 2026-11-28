@@ -7,6 +7,7 @@
 	<header>
 		<h1>Base de Datos - Altas</h1>
 	</header>
+	<div class="contenedor">
 <h1>Favor de llenar datos</h1>
 <form action="<?php echo $_SERVER['PHP_SELF']; ?>" method="post">
 Nombre:		<input type="text" name="nombre">  <br>
@@ -48,6 +49,7 @@ if(isset($_POST['nombre']) && isset($_POST['rfc']) && isset($_POST['correo']) &&
        	}
 }
 ?>
+	</div>
 <footer>
 	<p>
 		Renata Rodríguez Martínez | 189363

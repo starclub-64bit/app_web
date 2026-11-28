@@ -8,6 +8,7 @@
         <header>
             <h1>Actividad 20 - Date en PHP</h1>
         </header>
+        <div class="contenedor">
         <?php
             $dia = array("domingo","lunes","martes","miercoles","jueves","viernes","sábado");
             $dia_numero =date("w");
@@ -17,6 +18,7 @@
             $mes_numero =date("n");
             echo ", estamos en $mes[$mes_numero]";
         ?>
+        </div>
         <footer>
             <p>Renata Rodríguez Martínez | 189363</p>
         </footer>
