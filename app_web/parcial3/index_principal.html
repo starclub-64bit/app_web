@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Doki Doki Parcial 3</title>
+        <link rel="stylesheet" href="css/index_principal.css">
+    </head>
+    <body>
+
+        <div class="velo" id="velo"></div>
+        <div class="circulos"></div>
+        <div class="franja"></div>
+
+        <div class="contenido">
+            <div class="logo">
+                <img src="assets/Logo Parcial 3 App Web.png" alt="Parcial 3">
+            </div>
+
+            <div class="menu">
+                <a href="index.html" class="salir">Start</a>
+                <a href="../index.html" class="salir">Quit</a>
+            </div>
+        </div>
+
+        <img src="assets/60911578ffde10cee66f6247_Sayori-hc-724.webp" alt="Sayori" class="sayori">
+
+        <script>
+            const velo = document.getElementById("velo");
+
+            window.addEventListener("load", () => {
+                velo.classList.add("oculto");
+            });
+
+            window.addEventListener("pageshow", () => {
+                velo.classList.add("oculto");
+            });
+
+            document.querySelectorAll("a.salir").forEach((link) => {
+                link.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    const url = link.getAttribute("href");
+                    velo.classList.remove("oculto");
+                    setTimeout(() => {
+                        window.location.href = url;
+                    }, 350);
+                });
+            });
+        </script>
+
+    </body>
+</html>

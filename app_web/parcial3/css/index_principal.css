@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    background: #FCECF6;
+    font-family: Verdana, sans-serif;
+}
+
+.velo {
+    position: fixed;
+    inset: 0;
+    background: #f8b7d8;
+    z-index: 99;
+    opacity: 1;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+}
+
+.velo.oculto {
+    opacity: 0;
+}
+
+.circulos {
+    position: absolute;
+    width: 120%;
+    height: 120%;
+    top: -10%;
+    left: -10%;
+    background-image: radial-gradient(#f5cce1 20px, transparent 20px);
+    background-size: 120px 120px;
+    animation: fondo 18s linear infinite;
+}
+
+@keyframes fondo {
+    to {
+        transform: translate(120px, 120px);
+    }
+}
+
+.franja {
+    position: absolute;
+    left: 200px;
+    top: -50px;
+    width: 50px;
+    height: 120%;
+    background: #f7a8d0;
+    border-radius: 50px;
+}
+
+.contenido {
+    position: relative;
+    z-index: 10;
+    padding: 30px;
+    max-width: 400px;
+    animation: entrar 0.6s ease;
+}
+
+@keyframes entrar {
+    from {
+        opacity: 0;
+        transform: translateX(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.logo {
+    margin-bottom: 20px;
+}
+
+.logo img {
+    width: 340px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 8px 14px rgba(119, 90, 157, 0.16));
+    animation: flotar 3.5s ease-in-out infinite;
+}
+
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+.menu {
+    margin-top: 80px;
+}
+
+.menu a {
+    display: block;
+    width: 160px;
+    padding: 8px 15px;
+    margin: 12px 0;
+    text-decoration: none;
+    background: white;
+    color: #775a9d;
+    border-radius: 20px;
+    box-shadow: 0 6px 14px rgba(119, 90, 157, 0.12);
+    font-size: 28px;
+    font-weight: bold;
+    transition: 0.25s ease;
+}
+
+.menu a:hover {
+    transform: translateX(15px);
+    background: #ffd4eb;
+}
+
+.sayori {
+    position: absolute;
+    bottom: 0;
+    right: 20px;
+    height: 90vh;
+    z-index: 5;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.12));
+    animation: respirar 4s ease-in-out infinite;
+}
+
+@keyframes respirar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}

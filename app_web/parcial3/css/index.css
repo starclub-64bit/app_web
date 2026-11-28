@@ -1,0 +1,69 @@
+body{
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg,#a8d8ff,#dff4ff);
+            margin:0;
+            padding:30px;
+        }
+
+        .contenedor{
+            max-width:900px;
+            margin:auto;
+            background:white;
+            padding:25px;
+            border-radius:20px;
+            box-shadow:0 0 20px rgba(0,0,0,0.15);
+            border:4px solid #7dc8ff;
+        }
+
+        h1{
+            text-align:center;
+            color:#4a8ecf;
+            font-size:3em;
+        }
+
+        h3{
+            color:#4a8ecf;
+            border-bottom:2px solid #b8e3ff;
+            padding-bottom:5px;
+        }
+
+        ul{
+            list-style:none;
+            padding:0;
+        }
+
+        li{
+            margin:10px 0;
+        }
+
+        a{
+            display:block;
+            text-decoration:none;
+            background:#e8f7ff;
+            color:#2f5f8f;
+            padding:12px;
+            border-radius:12px;
+            transition:0.3s;
+            font-weight:bold;
+        }
+
+        a:hover{
+            background:#7dc8ff;
+            color:white;
+            transform:translateX(10px);
+        }
+
+        .sayori{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        .sayori img{
+            width:220px;
+        }
+
+        footer{
+            text-align:center;
+            margin-top:20px;
+            color:#5d8ab8;
+        }
