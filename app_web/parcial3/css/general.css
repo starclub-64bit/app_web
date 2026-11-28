@@ -1,22 +1,95 @@
-header {
-    background-color: rgb(238, 172, 209);
-    text-align: center;
-    color: rgb(255, 255, 255);
-    height: 100px;
-    align-items: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
+    min-height: 100vh;
+    background-color: #FCECF6;
     background-image: url("../assets/fondo.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    font-family: Verdana, sans-serif;
+    color: #5b467a;
+    padding: 0 24px 30px 24px;
+}
+
+header {
+    background-color: #f7a8d0;
+    color: #ffffff;
+    min-height: 85px;
+    padding: 15px 25px;
+    margin: 0 -24px 25px -24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 4px solid #ffffff;
+    box-shadow: 0 6px 14px rgba(119, 90, 157, 0.12);
+}
+
+h1, h2, h3 {
+    color: #775a9d;
+    margin-top: 12px;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 8px rgba(255, 255, 255, 0.9);
+}
+
+h1 {
+    font-size: 30px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 19px;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+    color: #4f3d6b;
+}
+
+button,
+input[type="button"],
+input[type="submit"] {
+    background-color: #ffffff;
+    color: #775a9d;
+    border: 2px solid #f7a8d0;
+    border-radius: 16px;
+    padding: 8px 18px;
+    margin: 6px 0;
+    font-family: Verdana, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(119, 90, 157, 0.12);
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background-color: #ffd4eb;
+    color: #5b467a;
+    transform: translateY(-2px);
 }
 
 footer {
-    background-color: rgb(238, 172, 209);
-    text-align: center;
-    color: rgb(255, 255, 255);
-    height: 100px;
+    background-color: #f7a8d0;
+    color: #ffffff;
+    min-height: 75px;
+    padding: 15px 25px;
+    margin: 30px -24px -30px -24px;
+    display: flex;
     align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-top: 4px solid #ffffff;
+    box-shadow: 0 -6px 14px rgba(119, 90, 157, 0.12);
 }

@@ -4,6 +4,7 @@
             Fecha en PHP
         </title>
         <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="css/general.css" media="all">
     </head>
     <body>
         <header>

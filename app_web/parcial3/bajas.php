@@ -1,7 +1,12 @@
 <html>
 <head><title>BAJA DE CLIENTES</title>
+<link rel="stylesheet" type="text/css" href="css/general.css" media="all">
+<meta charset="UTF-8">
 </head>
 <body>
+	<header>
+		<h1>Base de Datos - Bajas</h1>
+	</header>
 <h1>Favor de llenar datos</h1>
 <form action="<?php echo $_SERVER['PHP_SELF']; ?>" 
 method="post">
@@ -33,6 +38,10 @@ if(isset($_POST['rfc']))
        	}
 }
 ?>
-
+<footer>
+	<p>
+		Renata Rodríguez Martínez | 189363
+	</p>
+</footer>
 </body>
 </html>

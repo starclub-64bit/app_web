@@ -2,6 +2,7 @@
 	<head>
         <meta charset="UTF-8">
         <title>Saludo con PHP</title>
+		<link rel="stylesheet" type="text/css" href="css/general.css" media="all">
     </head>
 <body>
 <?php

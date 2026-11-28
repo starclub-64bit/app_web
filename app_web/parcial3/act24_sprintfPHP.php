@@ -2,9 +2,10 @@
     <head>
         <title>Sprintf</title>
         <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="css/general.css" media="all">
     </head>
     <body>
-        <h1>Actividad 24 - Sprintf</h1>
+        <header><h1>Actividad 24 - Sprintf</h1></header>
 
         <?php
         $num=26.3482837823781;

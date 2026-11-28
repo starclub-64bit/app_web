@@ -2,9 +2,15 @@
     <head>
         <title>Formulario</title>
         <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="css/general.css" media="all">
     </head>
 
     <body>
+        <header>
+            <h1>
+                Actividad 31 - Formulario Anagramas
+            </h1>
+        </header>
         <?php
             $palabra1 = $_POST['palabra1'];
             $palabra2 = $_POST['palabra2'];

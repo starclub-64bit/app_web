@@ -2,9 +2,12 @@
     <head>
         <title>Suma de Números</title>
         <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="css/general.css" media="all">
     </head>
     <body>
-        <h1>Actividad 21 - Suma de Números</h1>
+        <header>
+            <h1>Actividad 21 - Suma de Números</h1>
+        </header>
 
         <?php
         $num1=15;

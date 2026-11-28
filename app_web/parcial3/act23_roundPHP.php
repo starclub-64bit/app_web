@@ -2,9 +2,10 @@
     <head>
         <title>Redondeo de Números</title>
         <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="css/general.css" media="all">
     </head>
     <body>
-        <h1>Actividad 23 - Redondeo de Números</h1>
+        <header><h1>Actividad 23 - Redondeo de Números</h1></header>
 
         <?php
         $num=15.249;

@@ -2,9 +2,10 @@
     <head>
         <title>Operadores Matemáticos</title>
         <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="css/general.css" media="all">
     </head>
     <body>
-        <h1>Actividad 22 - Operadores Matemáticos</h1>
+        <header><h1>Actividad 22 - Operadores Matemáticos</h1></header>
         <h3>Calcular el IVA</h3>
         <?php
         $precio=100;

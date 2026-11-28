@@ -1,7 +1,12 @@
 <html>
 <head><title>CONSULTAS DE CLIENTES</title>
+<link rel="stylesheet" type="text/css" href="css/general.css" media="all">
+<meta charset="UTF-8">
 </head>
 <body>
+	<header>
+		<h1>Base de Datos - Consultas</h1>
+	</header>
 <h1>Consultas</h1>
 <?php
 include("config.php");	
@@ -22,6 +27,10 @@ if($conexion)
 	mysqli_close($conexion);
 }
 ?>
-
+<footer>
+	<p>
+		Renata Rodríguez Martínez | 189363
+	</p>
+</footer>
 </body>
 </html>
