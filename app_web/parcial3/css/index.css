@@ -3,9 +3,33 @@ body{
             background: linear-gradient(135deg,#a8d8ff,#dff4ff);
             margin:0;
             padding:30px;
-        }
+}
 
-        .contenedor{
+.btn-volver {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 100;
+            display: inline-block;
+            width: auto;
+            text-decoration: none;
+            background: #ffffff;
+            color: #4a8ecf;
+            border: 3px solid #7dc8ff;
+            padding: 10px 16px;
+            border-radius: 14px;
+            font-weight: bold;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            transition: 0.25s;
+}
+
+.btn-volver:hover {
+            background: #7dc8ff;
+            color: #ffffff;
+            transform: translateY(-2px);
+}
+
+.contenedor{
             max-width:900px;
             margin:auto;
             background:white;
@@ -13,30 +37,30 @@ body{
             border-radius:20px;
             box-shadow:0 0 20px rgba(0,0,0,0.15);
             border:4px solid #7dc8ff;
-        }
+}
 
-        h1{
+h1{
             text-align:center;
             color:#4a8ecf;
             font-size:3em;
-        }
+}
 
-        h3{
+h3{
             color:#4a8ecf;
             border-bottom:2px solid #b8e3ff;
             padding-bottom:5px;
-        }
+}
 
-        ul{
+ul{
             list-style:none;
             padding:0;
-        }
+}
 
-        li{
+li{
             margin:10px 0;
-        }
+}
 
-        a{
+a{
             display:block;
             text-decoration:none;
             background:#e8f7ff;
@@ -45,25 +69,25 @@ body{
             border-radius:12px;
             transition:0.3s;
             font-weight:bold;
-        }
+}
 
-        a:hover{
+a:hover{
             background:#7dc8ff;
             color:white;
             transform:translateX(10px);
-        }
+}
 
-        .sayori{
+.sayori{
             text-align:center;
             margin-bottom:20px;
-        }
+}
 
-        .sayori img{
+.sayori img{
             width:220px;
-        }
+}
 
-        footer{
+footer{
             text-align:center;
             margin-top:20px;
             color:#5d8ab8;
-        }
+}
